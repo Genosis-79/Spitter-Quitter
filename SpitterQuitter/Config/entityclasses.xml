@@ -1,0 +1,16 @@
+<configs>
+  <!-- Remove the Rancher AITask entirely -->
+  <remove xpath="/entity_classes/entity_class[@name='zombieRancher']/property[@name='AITask']" />
+
+  <!-- Append a replacement AITask without the ranged spit -->
+  <append xpath="/entity_classes/entity_class[@name='zombieRancher']">
+    <property name="AITask" value="
+		BreakBlock|
+		ApproachDistraction|
+		ApproachAndAttackTarget class=EntityPlayer,0,EntityBandit,0,EntityEnemyAnimal,0,EntityAnimal|
+		ApproachSpot|
+		Look|
+		Wander exePer=.1;lookMin=8;lookMax=15|
+	"/>
+  </append>
+</configs>

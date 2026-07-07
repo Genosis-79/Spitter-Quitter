@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+    <Name value="SpitterQuitters" />
+    <DisplayName value="Spitter Quitters" />
+    <Description value="Removes the rancher's ability to spit bees. It's gross and annoying." />
+    <Author value="Genosis" />
+    <Version value="3.0" />
+	<Website value="https://youtube.com/Genosis" />
+	<SkipWithAntiCheat value="true" />
+</xml>
